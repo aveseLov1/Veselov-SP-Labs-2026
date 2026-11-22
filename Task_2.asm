@@ -70,6 +70,13 @@ _start:
     mov rax, r12
     call print_number
 
+    ; пустая строка
+    mov rax, 1
+    mov rdi, 1
+    mov rsi, newline
+    mov rdx, 1
+    syscall
+
     ; Завершаем программу
     mov rax, 60
     xor rdi, rdi
